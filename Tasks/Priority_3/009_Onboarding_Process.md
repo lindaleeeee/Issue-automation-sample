@@ -18,3 +18,6 @@
 - [ ] **TASK-ONBOARD-PREF (Onboarding State)**
     - DataStore Preferences를 사용하여 '온보딩 완료 여부' 플래그 저장 및 관리
 
+
+
+

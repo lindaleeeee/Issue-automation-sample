@@ -23,3 +23,6 @@
 - [ ] **TASK-LAUNCHER-UI-04 (Quote Card)**
     - NO 선택 시 로컬 명언 데이터(JSON)에서 랜덤 명언 표시 기능 구현
 
+
+
+

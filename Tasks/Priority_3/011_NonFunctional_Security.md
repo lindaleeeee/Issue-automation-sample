@@ -20,3 +20,6 @@
     - Room Database의 `exportSchema` 설정 점검
     - ProGuard/R8 난독화 규칙 적용 확인
 
+
+
+
